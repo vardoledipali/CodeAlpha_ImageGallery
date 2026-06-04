@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🌄 Responsive Image Gallery</h1>
+
+<p class="subtitle">
+Explore beautiful images with smooth transitions and lightbox effects.
+</p>
+
+<div class="gallery">
+
+<img src="images/img1.jpeg" onclick="openLightbox(0)">
+<img src="images/img2.jpeg" onclick="openLightbox(1)">
+<img src="images/img3.jpeg" onclick="openLightbox(2)">
+<img src="images/img4.jpeg" onclick="openLightbox(3)">
+<img src="images/img5.jpeg" onclick="openLightbox(4)">
+<img src="images/img6.jpeg" onclick="openLightbox(5)">
+<img src="images/img7.jpeg" onclick="openLightbox(5)">
+<img src="images/img8.jpeg" onclick="openLightbox(5)">
+
+</div>
+
+<div class="lightbox" id="lightbox">
+
+<span class="close" onclick="closeLightbox()">&times;</span>
+
+<button class="prev" onclick="changeImage(-1)">❮</button>
+
+<img id="lightbox-img">
+
+<button class="next" onclick="changeImage(1)">❯</button>
+
+</div>
+
+<footer>
+Created by Dipali Vardole © 2026
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
